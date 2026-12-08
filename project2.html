@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dynamic Code Editor</title>
+
+    <link rel="stylesheet" href="project2.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Online Code Editor</h1>
+        <p>Write your code and see live output</p>
+
+        <div class="editors">
+
+            <div class="editor">
+                <h2>HTML</h2>
+                <textarea id="htmlCode" placeholder="Enter HTML code"></textarea>
+            </div>
+
+            <div class="editor">
+                <h2>CSS</h2>
+                <textarea id="cssCode" placeholder="Enter CSS code"></textarea>
+            </div>
+
+            <div class="editor">
+                <h2>JavaScript</h2>
+                <textarea id="jsCode" placeholder="Enter JavaScript code"></textarea>
+            </div>
+
+        </div>
+
+        <div class="buttons">
+            <button id="runBtn">Run Code</button>
+            <button id="clearBtn">Clear</button>
+            <button id="resetBtn">Reset</button>
+        </div>
+
+        <h2>Live Preview</h2>
+
+        <iframe id="preview" sandbox="allow-scripts"></iframe>
+
+    </div>
+
+    <script src="project2.js"></script>
+
+</body>
+</html>
